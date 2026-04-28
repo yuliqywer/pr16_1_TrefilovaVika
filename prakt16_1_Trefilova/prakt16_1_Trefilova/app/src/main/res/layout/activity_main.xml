@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@color/blue"
+    android:orientation="vertical">
+        <EditText
+            android:id="@+id/login"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:hint="your login"
+            android:inputType="text"
+            android:textSize="20sp"
+            />
+        <EditText
+            android:id="@+id/pass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:hint="your password"
+            android:inputType="textPassword"
+            android:textSize="20sp" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/save"
+            android:layout_width="390dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/but1"
+            android:layout_margin="10dp"
+            android:text="@string/save"
+            android:textAllCaps="false"
+            android:textSize="20dp"
+            android:onClick="handler"
+            />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/load"
+            android:layout_width="390dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/but1"
+            android:layout_margin="10dp"
+            android:text="@string/load"
+            android:textAllCaps="false"
+            android:textSize="20dp"
+            android:onClick="handler"
+            />
+    </LinearLayout>
